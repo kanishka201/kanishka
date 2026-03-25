@@ -1,0 +1,128 @@
+#Strings
+
+'''Strings in python are surrounded by either single quotation marks,
+or double quotation marks.'''
+
+#basec code
+"""
+print("Hello")
+print('Hello')
+
+
+print("It's alright")
+print("He is called 'Johnny'")
+print('He is called "Johnny"')
+
+
+
+"""
+
+#Strings are Arrays
+
+ #index value 
+'''
+a = "Hello, World!"
+print(a[1])
+'''
+
+ #for loop
+'''
+for x in "banana":
+  print(x)
+'''
+
+ #string length(len())
+'''
+a="Hello world"
+
+print(len(a))
+print("the string length is :",len(a))
+
+'''
+
+
+#keywords in python:
+'''
+#use the keyword :in
+
+a="i love python"
+
+print("love" in a)
+
+
+#if statement:
+
+b="hi i am akalya form kallakurichi"
+
+if "good" in b:
+    print("yes city is correct")
+
+else:
+    print("this not city")
+
+
+#use the keyword not in.
+
+
+b="hi i am akalya form kallakurichi"
+
+if "good" not in b:
+    print("yes city is correct")
+
+else:
+    print("this not city")
+
+'''
+
+
+
+#slicing string:
+
+'''
+f_n="Akalya_sivakumar"
+print(f_n)
+print(f_n[0:3])
+print(f_n[:])
+print(f_n[:4])
+print(f_n[2:])
+print(f_n[-1])
+print(f_n[-4:-1])
+print(f_n[::-1])
+'''
+
+
+#Modify Strings
+'''
+Python has a set of built-in methods that
+you can use on strings.
+
+
+w='python'
+
+print(w.upper())#Upper Case
+print(w.lower())#Lower Case
+
+'''
+
+#Lower Case
+'''
+The strip() method removes any whitespace from the beginning or the end:
+
+'''
+w='python'
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
